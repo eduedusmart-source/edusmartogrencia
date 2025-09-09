@@ -5,7 +5,7 @@ import os
 app = Flask(__name__)
 
 # 🔑 Gemini API Key (Render üzerinde Environment Variables kısmına eklenecek)
-genai.configure(api_key=os.environ["GEMINI_API_KEY"])
+genai.configure(api_key=os.environ["AIzaSyB7MdLCoV7jfnnB6suLoP2Uvc2Spl6uJvw"])
 
 @app.route("/")
 def home():
